@@ -1,0 +1,5 @@
+yt-dlp==2026.2.21
+python-dotenv==1.2.1
+aiohttp==3.13.3
+requests==2.32.5
+highrise-bot-sdk==24.1.0
